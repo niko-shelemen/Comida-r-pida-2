@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food - Tu Comida Favorita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#inicio" class="logo">FastFood</a>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+                <li><a href="#pago">Pedir Ahora</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <div class="hero">
+                <h1>Tu Comida Rápida Favorita, a un Clic de Distancia</h1>
+                <p>Las mejores hamburguesas, pizzas y más, entregadas en tu puerta.</p>
+                <a href="#menu" class="btn">Ver Menú</a>
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2>Nuestro Menú</h2>
+            <div class="menu-container">
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300" alt="Hamburguesa Clásica">
+                    <h3>Hamburguesa Clásica</h3>
+                    <p>Carne de res, lechuga, tomate, queso y nuestra salsa especial.</p>
+                    <span class="price">$8.99</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300" alt="Pizza Pepperoni">
+                    <h3>Pizza Pepperoni</h3>
+                    <p>La clásica pizza de pepperoni con extra queso mozzarella.</p>
+                    <span class="price">$12.99</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300" alt="Papas Fritas">
+                    <h3>Papas Fritas</h3>
+                    <p>Crujientes y doradas, el acompañamiento perfecto.</p>
+                    <span class="price">$3.99</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Tu Nombre" required>
+                <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+                <textarea name="message" placeholder="Tu Mensaje" required></textarea>
+                <button type="submit" class="btn">Enviar Mensaje</button>
+            </form>
+        </section>
+
+        <section id="ubicacion">
+            <h2>Nuestra Ubicación</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260295773!2d-75.5699317257345!3d6.194420193789467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e46828f1cf1d3ad%3A0x4a43a4a0e4479ddf!2sParque%20El%20Poblado!5e0!3m2!1ses-419!2sco!4v1715886477144!5m2!1ses-419!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <section id="pago">
+            <h2>Realiza tu Pedido</h2>
+            <form id="payment-form">
+                <input type="text" id="card-name" placeholder="Nombre en la Tarjeta" required>
+                <input type="text" id="card-number" placeholder="Número de Tarjeta" required>
+                <input type="text" id="card-expiry" placeholder="Fecha de Vencimiento (MM/AA)" required>
+                <input type="text" id="card-cvc" placeholder="CVC" required>
+                <button type="submit" class="btn">Pagar Ahora</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FastFood. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
